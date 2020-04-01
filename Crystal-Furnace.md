@@ -6,3 +6,5 @@ The emerald furnace is a third tier furnace included with the mod by default. Th
 
 ## Recipe
 ![](https://i.imgur.com/FVkAhhC.png)
+
+*Recipe will accept any form of glass block
