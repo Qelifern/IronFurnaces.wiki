@@ -11,18 +11,19 @@
 ![](https://i.imgur.com/45sEFVY.png) Silver Furnace  
 
 **Upgrades**  
-![](https://i.imgur.com/CVIigjP.png) Stone to Iron Furnace  
-![](https://i.imgur.com/iKHgHyg.png) Iron to Gold Furnace  
-![](https://i.imgur.com/3L8yIVj.png) Gold to Diamond Furnace  
-![](https://i.imgur.com/OVKvEOA.png) Diamond to Emerald Furnace  
-![](https://i.imgur.com/KGN17Bg.png) Diamond to Crystal Furnace  
-![](https://i.imgur.com/xWYTekY.png) Crystal to Obsidian Furnace
+![](https://i.imgur.com/CVIigjP.png) [Stone to Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Stone-to-Iron-Upgrade)  
+![](https://i.imgur.com/iKHgHyg.png) [Iron to Gold Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Iron-to-Gold-Upgrade)  
+![](https://i.imgur.com/3L8yIVj.png) [Gold to Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Gold-to-Diamond-Upgrade)  
+![](https://i.imgur.com/OVKvEOA.png) [Diamond to Emerald Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Diamond-to-Emerald-Upgrade)  
+![](https://i.imgur.com/KGN17Bg.png) [Diamond to Crystal Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Diamond-to-Crystal-Upgrade)  
+![](https://i.imgur.com/xWYTekY.png) [Crystal to Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Crystal-to-Obsidian-Upgrade)  
+![](https://i.imgur.com/6OX6Dqq.png) [Emerald to Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Emerald-to-Obsidian-Upgrade)
 
 **Augments**  
-![](https://i.imgur.com/L9JQea7.png) Blasting  
-![](https://i.imgur.com/dPHtppj.png) Smoking  
+![](https://i.imgur.com/L9JQea7.png) [Blasting](https://github.com/Qelifern/IronFurnaces/wiki/Blasting-Augment)  
+![](https://i.imgur.com/dPHtppj.png) [Smoking](https://github.com/Qelifern/IronFurnaces/wiki/Smoker-Augment)  
 
 **Misc**  
-![](https://i.imgur.com/6iwaV6B.png) Wireless Heater (Item)  
-![](https://i.imgur.com/yqbT84Y.png) [Wireless Heater (Block)](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater) 
+![](https://i.imgur.com/6iwaV6B.png) [Wireless Heater (Item)](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Item)  
+![](https://i.imgur.com/yqbT84Y.png) [Wireless Heater (Block)](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Block) 
 
