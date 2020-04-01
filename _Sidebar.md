@@ -9,7 +9,6 @@ Emerald Furnace
 Obsidian Furnace  
 Crystal Furnace  
 
-*(Compat)*  
 Copper Furnace  
 Silver Furnace  
 
