@@ -1,4 +1,4 @@
-[Home](https://github.com/Qelifern/IronFurnaces/wiki)
+**[Home](https://github.com/Qelifern/IronFurnaces/wiki)**
 
 **Furnaces**  
 
