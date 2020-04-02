@@ -1,4 +1,5 @@
-**[Home](https://github.com/Qelifern/IronFurnaces/wiki)**
+**[Home](https://github.com/Qelifern/IronFurnaces/wiki)**  
+**[Crafting Recipes](https://github.com/Qelifern/IronFurnaces/wiki/Crafting-Recipes)**
 
 **Furnaces**  
 ![](https://i.imgur.com/NT5VykQ.png) [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Iron-Furnace)  
