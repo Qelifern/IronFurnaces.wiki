@@ -1,0 +1,54 @@
+## Furnaces
+### Iron Furnace  
+![](https://i.imgur.com/lYUfdCu.png)
+
+### Gold Furnace
+![](https://i.imgur.com/o04AkMV.png)
+
+### Diamond Furnace
+![](https://i.imgur.com/A6PmKaO.png)
+
+### Emerald Furnace
+![](https://i.imgur.com/tGfBOO4.png)
+
+### Crystal Furnace 
+![](https://i.imgur.com/FVkAhhC.png)
+
+### Obsidian Furnace
+![](https://i.imgur.com/3AMmcEj.png)
+
+## Augments
+### Smoking
+![](https://i.imgur.com/IFbdQXO.png)
+
+### Blasting
+![](https://i.imgur.com/5MtDjbB.png)
+
+## Upgrades
+### Stone to Iron Furnace
+![](https://i.imgur.com/rfug4f4.png)
+
+### Iron to Gold Furnace
+![](https://i.imgur.com/5lovEDo.png)
+
+### Gold to Diamond Furnace
+![](https://i.imgur.com/494yrsM.png)
+
+### Diamond to Emerald Furnace
+![](https://i.imgur.com/FZx7NXt.png)
+
+### Diamond to Crystal Furnace
+![](https://i.imgur.com/OnWQJlg.png)
+
+### Emerald to Obsidian Furnace
+![](https://i.imgur.com/sWJ74Eu.png)
+
+### Crystal to Obsidian Furnace
+![](https://i.imgur.com/3f6fT4y.png)
+
+## Misc
+### Wireless Heater Item
+![](https://i.imgur.com/YaUcKlT.png)
+
+### Wireless Heater Block
+![](https://i.imgur.com/IEdYHOP.png)
