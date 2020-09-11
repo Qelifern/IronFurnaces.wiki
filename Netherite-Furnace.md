@@ -4,6 +4,4 @@ The Netherite Furnace is the fifth tier furnace included with the mod by default
 
 
 ## Recipe
-
-### Netherite Furnace
 ![](https://imgur.com/rgKORSi.png)
