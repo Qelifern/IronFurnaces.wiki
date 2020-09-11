@@ -17,11 +17,20 @@
 ### Obsidian Furnace
 ![](https://i.imgur.com/3AMmcEj.png)
 
+### Netherite Furnace
+![](https://i.imgur.com/3AMmcEj.png)
+
 ## Augments
 ### Smoking
 ![](https://i.imgur.com/IFbdQXO.png)
 
 ### Blasting
+![](https://i.imgur.com/5MtDjbB.png)
+
+### Speed
+![](https://i.imgur.com/5MtDjbB.png)
+
+### Fuel Efficiency
 ![](https://i.imgur.com/5MtDjbB.png)
 
 ## Upgrades
@@ -42,6 +51,9 @@
 
 ### Emerald to Obsidian Furnace
 ![](https://i.imgur.com/sWJ74Eu.png)
+
+### Crystal to Obsidian Furnace
+![](https://i.imgur.com/3f6fT4y.png)
 
 ### Crystal to Obsidian Furnace
 ![](https://i.imgur.com/3f6fT4y.png)
