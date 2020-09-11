@@ -6,8 +6,9 @@
 ![](https://i.imgur.com/Dk7Qxsn.png) [Gold Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Gold-Furnace)  
 ![](https://i.imgur.com/bEHU4JW.png) [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Diamond-Furnace)  
 ![](https://i.imgur.com/H1kUCbw.png) [Emerald Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Emerald-Furnace)  
-![](https://i.imgur.com/dmudAUv.png) [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Obsidian-Furnace)  
 ![](https://i.imgur.com/E9WeUrj.png) [Crystal Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Crystal-Furnace)  
+![](https://i.imgur.com/dmudAUv.png) [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Obsidian-Furnace)  
+![](https://i.imgur.com/E9WeUrj.png) [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Netherite-Furnace)  
 ![](https://i.imgur.com/m3J1vid.png) Copper Furnace  
 ![](https://i.imgur.com/45sEFVY.png) Silver Furnace  
 
