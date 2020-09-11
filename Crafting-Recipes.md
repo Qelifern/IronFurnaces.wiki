@@ -18,7 +18,7 @@
 ![](https://i.imgur.com/3AMmcEj.png)
 
 ### Netherite Furnace
-![](https://i.imgur.com/3AMmcEj.png)
+![](https://imgur.com/rgKORSi.png)
 
 ## Augments
 ### Smoking
@@ -28,10 +28,10 @@
 ![](https://i.imgur.com/5MtDjbB.png)
 
 ### Speed
-![](https://i.imgur.com/5MtDjbB.png)
+![](https://imgur.com/teQMHeJ.png)
 
 ### Fuel Efficiency
-![](https://i.imgur.com/5MtDjbB.png)
+![](https://imgur.com/AVRQrXO.png)
 
 ## Upgrades
 ### Stone to Iron Furnace
@@ -55,8 +55,8 @@
 ### Crystal to Obsidian Furnace
 ![](https://i.imgur.com/3f6fT4y.png)
 
-### Crystal to Obsidian Furnace
-![](https://i.imgur.com/3f6fT4y.png)
+### Obsidian to Netherite Furnace
+![](https://imgur.com/892GGzN.png)
 
 ## Misc
 ### Wireless Heater Item
