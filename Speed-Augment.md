@@ -4,3 +4,4 @@ This augment will allow recipes to cook twice as fast, with the cost of having t
 
 ## Recipe
 ![](https://imgur.com/teQMHeJ.png)
+*This recipe will accept any form of stone
