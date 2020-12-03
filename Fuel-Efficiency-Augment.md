@@ -4,3 +4,5 @@ This augment will make all recipes take 25% longer, however, this augment heats 
 
 ## Recipe
 ![](https://imgur.com/AVRQrXO.png)
+
+*This recipe will accept any form of stone
