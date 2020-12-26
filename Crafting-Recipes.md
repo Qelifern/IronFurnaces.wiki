@@ -59,8 +59,8 @@
 ![](https://imgur.com/892GGzN.png)
 
 ## Misc
-### Wireless Heater Item
-![](https://i.imgur.com/YaUcKlT.png)
+### Wireless Heat Receiver
+![](https://i.imgur.com/4bkgyUQ.png)
 
 ### Wireless Heater Block
 ![](https://i.imgur.com/IEdYHOP.png)
