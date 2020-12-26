@@ -7,5 +7,5 @@ The Wireless Heater Item is an item which accepts heat from the Wireless Heater 
 
 **Recipe:**
 <p>
-<img src="https://i.imgur.com/YaUcKlT.png" align="bottom"/>
+<img src="https://i.imgur.com/4bkgyUQ.png" align="bottom"/>
 </p>
