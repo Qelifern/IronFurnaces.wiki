@@ -62,5 +62,5 @@
 ### Wireless Heat Receiver
 ![](https://i.imgur.com/4bkgyUQ.png)
 
-### Wireless Heater Block
+### Wireless Heat Transmitter
 ![](https://i.imgur.com/IEdYHOP.png)
