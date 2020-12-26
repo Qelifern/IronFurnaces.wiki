@@ -29,6 +29,6 @@
 ![](https://imgur.com/2X62SKM.png) [Fuel-Efficiency](https://github.com/Qelifern/IronFurnaces/wiki/Fuel-Efficiency-Augment)  
 
 **Misc**  
-![](https://i.imgur.com/6iwaV6B.png) [Wireless Heater (Item)](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Item)  
-![](https://i.imgur.com/yqbT84Y.png) [Wireless Heater (Block)](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Block) 
+![](https://i.imgur.com/6iwaV6B.png) [Wireless Heat Reciever](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Item)  
+![](https://i.imgur.com/yqbT84Y.png) [Wireless Heater Transmitter](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heater-Block) 
 
