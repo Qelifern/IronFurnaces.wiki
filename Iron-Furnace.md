@@ -4,3 +4,5 @@ The iron furnace is the most basic furnace included with the mod by default. Thi
 
 ## Recipes
 ![](https://i.imgur.com/RcueDUu.png)
+
+*Recipe will accept any form of glass block
