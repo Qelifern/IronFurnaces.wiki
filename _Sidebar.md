@@ -9,7 +9,7 @@
 ![](https://i.imgur.com/E9WeUrj.png) [Crystal Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Crystal-Furnace)  
 ![](https://i.imgur.com/dmudAUv.png) [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Obsidian-Furnace)  
 ![](https://imgur.com/bfTdg2Q.png) [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Netherite-Furnace)  
-![](https://i.imgur.com/m3J1vid.png) Copper Furnace  
+![](https://i.imgur.com/SJP42vr.png) Copper Furnace  
 ![](https://i.imgur.com/45sEFVY.png) Silver Furnace  
 
 **Upgrades**  
