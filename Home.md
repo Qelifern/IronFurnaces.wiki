@@ -1,5 +1,5 @@
 # Welcome to the Iron Furnaces wiki!
-![](https://i.imgur.com/6x9AROR.png)
+![](https://i.imgur.com/yWGgGVF.png)
 
 Iron Furnaces is a mod based on cpw's Iron Chests mod, this mod for Minecraft adds a few different tiers to the already existing block known as the furnace.
 
