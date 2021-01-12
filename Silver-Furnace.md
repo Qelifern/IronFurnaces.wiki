@@ -5,4 +5,5 @@ The Silver Furnace is the tier 1 and 1/2 furnace acting as a middle point from c
 ## Recipe
 ![](https://i.imgur.com/BWnWVRv.png)
 
+*Recipe will accept any form of glass block
 *Recipe will accept any form of silver ingot with the forge tag ingots/silver, in this image, silver ingots from Thermal Expansion is used.
