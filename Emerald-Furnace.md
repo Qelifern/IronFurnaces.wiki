@@ -5,4 +5,4 @@ The emerald furnace is the third tier furnace included with the mod by default. 
 *This furnace is equivalent to the crystal furnace
 
 ## Recipe
-![](https://i.imgur.com/tGfBOO4.png)
+![](https://i.imgur.com/EdfX8zS.png)
