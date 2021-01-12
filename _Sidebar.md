@@ -20,12 +20,12 @@
 ![](https://i.imgur.com/KGN17Bg.png) [Diamond to Crystal Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Diamond-to-Crystal-Upgrade)  
 ![](https://i.imgur.com/xWYTekY.png) [Crystal to Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Crystal-to-Obsidian-Upgrade)  
 ![](https://i.imgur.com/6OX6Dqq.png) [Emerald to Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Emerald-to-Obsidian-Upgrade)     
-![](https://i.imgur.com/tivWrqs.png) [Obsidian to Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Obsidian-To-Netherite-Upgrade)
-![](https://i.imgur.com/tivWrqs.png) Stone to Copper Furnace
-![](https://i.imgur.com/tivWrqs.png) Copper to Iron Furnace
-![](https://i.imgur.com/tivWrqs.png) Copper to Silver Furnace
-![](https://i.imgur.com/tivWrqs.png) Iron to Silver Furnace
-![](https://i.imgur.com/tivWrqs.png) Silver to Gold Furnace
+![](https://i.imgur.com/tivWrqs.png) [Obsidian to Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Obsidian-To-Netherite-Upgrade)      
+![](https://i.imgur.com/tivWrqs.png) Stone to Copper Furnace                                                                                           
+![](https://i.imgur.com/tivWrqs.png) Copper to Iron Furnace                                                                                           
+![](https://i.imgur.com/tivWrqs.png) Copper to Silver Furnace                                                                                           
+![](https://i.imgur.com/tivWrqs.png) Iron to Silver Furnace                                                                                           
+![](https://i.imgur.com/tivWrqs.png) Silver to Gold Furnace                                                                                           
 
 **Augments**  
 ![](https://i.imgur.com/L9JQea7.png) [Blasting](https://github.com/Qelifern/IronFurnaces/wiki/Blasting-Augment)  
