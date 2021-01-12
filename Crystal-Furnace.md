@@ -5,6 +5,6 @@ The crystal furnace is a third tier furnace included with the mod by default. Th
 *This furnace is equivalent to the emerald furnace
 
 ## Recipe
-![](https://i.imgur.com/FVkAhhC.png)
+![](https://i.imgur.com/lyBCuxm.png)
 
 *Recipe will accept any form of glass block
