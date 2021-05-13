@@ -41,7 +41,7 @@
 ![](https://i.imgur.com/5lovEDo.png)
 
 ### Gold to Diamond Furnace
-![](https://i.imgur.com/494yrsM.png)
+![](https://i.imgur.com/LGMaMSG.png)
 
 ### Diamond to Emerald Furnace
 ![](https://i.imgur.com/FZx7NXt.png)
