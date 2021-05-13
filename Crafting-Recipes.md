@@ -6,7 +6,7 @@
 ![](https://i.imgur.com/o04AkMV.png)
 
 ### Diamond Furnace
-![](https://i.imgur.com/A6PmKaO.png)
+![](https://i.imgur.com/mBqP7dR.png)
 
 ### Emerald Furnace
 ![](https://i.imgur.com/tGfBOO4.png)
