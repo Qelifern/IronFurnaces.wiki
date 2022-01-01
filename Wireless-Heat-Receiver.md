@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/spa1eqr.png" align="left" width="200" height="200"/>
+<img src="https://i.imgur.com/spa1eqr.png" align="left" width="250" height="250"/>
 
 ## Description
 <p>
