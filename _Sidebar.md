@@ -31,6 +31,7 @@
 ![](https://i.imgur.com/L9JQea7.png) [Blasting](https://github.com/Qelifern/IronFurnaces/wiki/Blasting-Augment)  
 ![](https://i.imgur.com/dPHtppj.png) [Smoking](https://github.com/Qelifern/IronFurnaces/wiki/Smoker-Augment)  
 ![](https://imgur.com/oQzaY5m.png) [Speed](https://github.com/Qelifern/IronFurnaces/wiki/Speed-Augment)  
+![](https://i.imgur.com/mMRnSPe.png) [Fuel Efficiency](https://github.com/Qelifern/IronFurnaces/wiki/Fuel-Efficiency-Augment)  
 ![](https://i.imgur.com/mMRnSPe.png) [Generator](https://github.com/Qelifern/IronFurnaces/wiki/Generator-Augment)  
 ![](https://i.imgur.com/XRsw7PO.png) [Factory](https://github.com/Qelifern/IronFurnaces/wiki/Factory-Augment)  
 
