@@ -31,8 +31,8 @@
 ![](https://i.imgur.com/L9JQea7.png) [Blasting](https://github.com/Qelifern/IronFurnaces/wiki/Blasting-Augment)  
 ![](https://i.imgur.com/dPHtppj.png) [Smoking](https://github.com/Qelifern/IronFurnaces/wiki/Smoker-Augment)  
 ![](https://imgur.com/oQzaY5m.png) [Speed](https://github.com/Qelifern/IronFurnaces/wiki/Speed-Augment)  
-![](https://imgur.com/2X62SKM.png) [Generator](https://github.com/Qelifern/IronFurnaces/wiki/Generator-Augment)  
-![](https://imgur.com/2X62SKM.png) [Factory](https://github.com/Qelifern/IronFurnaces/wiki/Factory-Augment)  
+![](https://i.imgur.com/mMRnSPe.png) [Generator](https://github.com/Qelifern/IronFurnaces/wiki/Generator-Augment)  
+![](https://i.imgur.com/XRsw7PO.png) [Factory](https://github.com/Qelifern/IronFurnaces/wiki/Factory-Augment)  
 
 **Misc**  
 ![](https://i.imgur.com/6iwaV6B.png) [Wireless Heat Reciever](https://github.com/Qelifern/IronFurnaces/wiki/Wireless-Heat-Receiver)  
