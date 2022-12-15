@@ -4,7 +4,7 @@ The furnaces each have a logical upgrade path, as well as an upgrade item associ
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987965218846/iron_furnace.png" align="left" width="226"/>
 
 ### Description
-The iron furnace is the most basic furnace included with the mod by default. It is created by either crafting the block itself, or using the [Stone to Iron Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an iron furnace as well by using the [Copper to Iron Furnace Upgrade]().
+The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an iron furnace as well by using the [Copper to Iron Furnace Upgrade]().
 
 Cooktime: 160 (8 Items / Second)  
 Items Processed: 1 item
