@@ -114,5 +114,5 @@ Items Processed: 64 items
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300/>
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734881879183473/ironfurnaces_rainbow_core.png" width = 300/>
- <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734882558648451/ironfurnaces_rainbow_plating_no_silver.png" width = 300/>
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734882558648451/ironfurnaces_rainbow_plating_no_silver.png" width = 300 align = "right"/>
 </p>
