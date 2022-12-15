@@ -15,7 +15,6 @@ Items Processed: 1 item
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/>
 </p>
 
-
 ## Gold Furnace
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226"/>
 
