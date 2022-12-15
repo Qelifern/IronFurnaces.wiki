@@ -1,6 +1,6 @@
 The furnaces each have a logical upgrade path, as well as an upgrade item associated with them. Progressing through the logical upgrade path will yield new results when using the furnace, such as an increase and speed and effectiveness when using certain [augments](https://github.com/Qelifern/IronFurnaces/wiki/Furnace-Augments). Some furnaces are capable of processing multiple items at once by default, and this additional processing bonus also carries over when using the [Factory Augment](). This page serves to provide a brief overview of all furnaces included in the mod, as well as their crafting recipes. For a complete list of crafting recipes of all blocks and item included in the mod, see the ![](https://cdn.discordapp.com/attachments/692192833637187706/1053008203123793960/crafting_table_front.png) [Crafting Recipes](https://github.com/Qelifern/IronFurnaces/wiki/Crafting-Recipes) page.
 
-## Iron Furnace
+## Iron Furnace [Tier 1]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987965218846/iron_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -15,7 +15,7 @@ Items Processed: 1 item
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/>
 </p>
 
-## Gold Furnace
+## Gold Furnace [Tier 2]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -30,7 +30,7 @@ Items Processed: 1 item
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053027092465459241/ironfurnaces_furnaces_gold_furnace2.png" width = 300/>
 </p>
 
-## Diamond Furnace
+## Diamond Furnace [Tier 3]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987352871023/diamond_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -44,7 +44,7 @@ Items Processed: 1 item
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053029498632810567/ironfurnaces_furnaces_diamond_furnace.png" width = 300/>
 </p>
 
-## Emerald Furnace
+## Emerald Furnace [Tier 4]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987562561536/emerald_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -58,7 +58,7 @@ Items Processed: 1 item
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
 </p>
 
-## Crystal Furnace
+## Crystal Furnace [Tier 4]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932989164789810/crystal_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -72,7 +72,7 @@ Items Processed: 1 item
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053030522063966288/ironfurnaces_furnaces_crystal_furnace.png" width = 300/>
 </p>
 
-## Obsidian Furnace
+## Obsidian Furnace [Tier 5]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988523069490/obsidian_furnace.png" align="left" width="226"/>
 
 ### Description
@@ -87,7 +87,7 @@ Items Processed: 1 item
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857388642324/ironfurnaces_furnaces_obsidian_furnace2.png" width = 300/>
 </p>
 
-## Netherite Furnace
+## Netherite Furnace [Tier 6]
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988208500817/netherite_furnace.png" align="left" width="226"/>
 
 ### Description
