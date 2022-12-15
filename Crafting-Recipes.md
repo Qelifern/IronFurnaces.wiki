@@ -1,66 +1,123 @@
+This page serves to provide an easy to access reference for all of the crafting recipes in the mod.
+
 ## Furnaces
-### Iron Furnace  
-![](https://i.imgur.com/lYUfdCu.png)
+### Iron Furnace
+<p float="left">
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png" width = 300/>
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/>
+</p>
 
 ### Gold Furnace
-![](https://i.imgur.com/o04AkMV.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857787088926/ironfurnaces_furnaces_gold_furnace.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053027092465459241/ironfurnaces_furnaces_gold_furnace2.png" width = 300/>
+</p>
 
 ### Diamond Furnace
-![](https://i.imgur.com/mBqP7dR.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053029498632810567/ironfurnaces_furnaces_diamond_furnace.png" width = 300/>
+</p>
 
 ### Emerald Furnace
-![](https://i.imgur.com/tGfBOO4.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
+</p>
 
-### Crystal Furnace 
-![](https://i.imgur.com/FVkAhhC.png)
+### Crystal Furnace
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053030522063966288/ironfurnaces_furnaces_crystal_furnace.png" width = 300/>
+</p>
 
 ### Obsidian Furnace
-![](https://i.imgur.com/3AMmcEj.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734860114939914/ironfurnaces_furnaces_obsidian_furnace.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857388642324/ironfurnaces_furnaces_obsidian_furnace2.png" width = 300/>
+</p>
 
 ### Netherite Furnace
-![](https://imgur.com/rgKORSi.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859733246072/ironfurnaces_furnaces_netherite_furnace.png" width = 300/>
+</p>
 
-## Augments
-### Smoking
-![](https://i.imgur.com/IFbdQXO.png)
+### Rainbow Furnace
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300/>
+</p>
 
-### Blasting
-![](https://i.imgur.com/5MtDjbB.png)
+### Copper Furnace
+<p float="left">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734843618734090/ironfurnaces_furnaces_copper_furnace.png" width = 300/>
+</p>
 
-### Speed
-![](https://imgur.com/teQMHeJ.png)
+### Silver Furnace
+<p float="left">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053055946240315422/ironfurnaces_furnaces_silver_furnace2.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053056629098164255/ironfurnaces_furnaces_silver_furnace_3.png" width = 300/>
+</p>
 
-### Fuel Efficiency
-![](https://imgur.com/AVRQrXO.png)
+### Allthemodium Furnace
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043434606309426/ironfurnaces_furnaces_allthemodium_furnace.png" width = 300/>
+</p>
 
-## Upgrades
-### Stone to Iron Furnace
-![](https://i.imgur.com/rfug4f4.png)
+### Vibranium Furnace
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433931022496/ironfurnaces_furnaces_vibranium_furnace.png" width = 300/>
+</p>
 
-### Iron to Gold Furnace
-![](https://i.imgur.com/5lovEDo.png)
+### Unobtanium Furnace
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433591287838/ironfurnaces_furnaces_unobtainium_furnace.png" width = 300/>
+</p>
 
-### Gold to Diamond Furnace
-![](https://i.imgur.com/LGMaMSG.png)
+## Upgrade Items
 
-### Diamond to Emerald Furnace
-![](https://i.imgur.com/FZx7NXt.png)
+### Stone to Iron Furnace Upgrade
+<p float="right">
+ <img src="" width = 300/>
+</p>
 
-### Diamond to Crystal Furnace
-![](https://i.imgur.com/OnWQJlg.png)
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734903484035152/ironfurnaces_upgrades_upgrade_iron.png" width = 300/>
+</p>
 
-### Emerald to Obsidian Furnace
-![](https://i.imgur.com/sWJ74Eu.png)
+### Iron to Gold Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734903081369610/ironfurnaces_upgrades_upgrade_gold.png" width = 300/>
+</p>
 
-### Crystal to Obsidian Furnace
-![](https://i.imgur.com/3f6fT4y.png)
+### Gold to Diamond Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053061889829122089/ironfurnaces_upgrades_upgrade_diamond.png" width = 300/>
+</p>
 
-### Obsidian to Netherite Furnace
-![](https://imgur.com/892GGzN.png)
+### Diamond to Emerald Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
+</p>
 
-## Misc
-### Wireless Heat Receiver
-![](https://i.imgur.com/4bkgyUQ.png)
+### Diamond to Crystal Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053062404579282984/ironfurnaces_upgrades_upgrade_crystal.png" width = 300/>
+</p>
 
-### Wireless Heat Transmitter
-![](https://i.imgur.com/IEdYHOP.png)
+### Emerald to Obsidian Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734901453996173/ironfurnaces_upgrades_upgrade_obsidian.png" width = 300/>
+</p>
+
+### Crystal to Obsidian Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053062719328239666/ironfurnaces_upgrades_upgrade_obsidian2.png" width = 300/>
+</p>
+
+### Obsidian to Netherite Upgrade
+
+### Netherite to Allthemodium Furnace Upgrade
+
+### Allthemodium to Vibranium Furnace Upgrade
+
+### Vibranium to Unobtanium Furnace Upgrade
+
+
+
