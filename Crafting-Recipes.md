@@ -1,71 +1,71 @@
 This page serves to provide an easy to access reference for all of the crafting recipes in the mod.
 
 ## Furnaces
-### Iron Furnace
+### [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#iron-furnace-tier-1)
 <p float="left">
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png" width = 300/>
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/>
 </p>
 
-### Gold Furnace
+### [Gold Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#gold-furnace-tier-2)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857787088926/ironfurnaces_furnaces_gold_furnace.png" width = 300/>
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053027092465459241/ironfurnaces_furnaces_gold_furnace2.png" width = 300/>
 </p>
 
-### Diamond Furnace
+### [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#diamond-furnace-tier-3)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053029498632810567/ironfurnaces_furnaces_diamond_furnace.png" width = 300/>
 </p>
 
-### Emerald Furnace
+### [Emerald Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#emerald-furnace-tier-4)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
 </p>
 
-### Crystal Furnace
+### [Crystal Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#crystal-furnace-tier-4)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053030522063966288/ironfurnaces_furnaces_crystal_furnace.png" width = 300/>
 </p>
 
-### Obsidian Furnace
+### [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#obsidian-furnace-tier-5)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734860114939914/ironfurnaces_furnaces_obsidian_furnace.png" width = 300/>
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857388642324/ironfurnaces_furnaces_obsidian_furnace2.png" width = 300/>
 </p>
 
-### Netherite Furnace
+### [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#netherite-furnace-tier-6)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859733246072/ironfurnaces_furnaces_netherite_furnace.png" width = 300/>
 </p>
 
-### Rainbow Furnace
+### [Rainbow Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#rainbow-furnace)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300/>
 </p>
 
-### Copper Furnace
+### [Copper Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#copper-furnace-tier-0)
 <p float="left">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734843618734090/ironfurnaces_furnaces_copper_furnace.png" width = 300/>
 </p>
 
-### Silver Furnace
+### [Silver Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#silver-furnace-tier-15)
 <p float="left">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053055946240315422/ironfurnaces_furnaces_silver_furnace2.png" width = 300/>
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053056629098164255/ironfurnaces_furnaces_silver_furnace_3.png" width = 300/>
 </p>
 
-### Allthemodium Furnace
+### [Allthemodium Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#allthemodium-furnace)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053043434606309426/ironfurnaces_furnaces_allthemodium_furnace.png" width = 300/>
 </p>
 
-### Vibranium Furnace
+### [Vibranium Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#vibranium-furnace)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433931022496/ironfurnaces_furnaces_vibranium_furnace.png" width = 300/>
 </p>
 
-### Unobtanium Furnace
+### [Unobtanium Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#unobtanium-furnace)
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433591287838/ironfurnaces_furnaces_unobtainium_furnace.png" width = 300/>
 </p>
