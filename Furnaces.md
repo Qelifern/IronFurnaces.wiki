@@ -33,7 +33,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988757958776/silver_furnace.png" align="left" width="226"/>
 
 ### Description
-The silver furnace is created by either crafting the block itself, or using the [Copper to Silver Furnace Upgrade]() on a [Copper Furnace](). Additionally the [Iron Furnace]() can be upgraded to a silver furnace as well by using the [Iron to Silver Furnace Upgrade](). This furnace requires a mod that adds silver ingots to the game.
+The silver furnace is created by either crafting the block itself, or using the [Copper to Silver Furnace Upgrade]() on a [Copper Furnace](). Additionally the [Iron Furnace]() can be upgraded to a silver furnace as well by using the [Iron to Silver Furnace Upgrade]().
 
 Cooktime: 140 (1 Item / 7 Seconds)  
 Items Processed: 1 item
