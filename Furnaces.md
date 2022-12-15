@@ -105,7 +105,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988208500817/netherite_furnace.png" align="left" width="226"/>
 
 ### Description
-The Netherite Furnace is created by either crafting the block itself, or using either the [Obsidian to Netherite Furnace Upgrade]() on an [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#emerald-furnace).
+The Netherite Furnace is created by either crafting the block itself, or using the [Obsidian to Netherite Furnace Upgrade]() on an [Obsidian Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#emerald-furnace).
 
 Cooktime: 5 (4 Items / 1 Second)  
 Items Processed: 1 item
@@ -133,7 +133,7 @@ Items Processed: 64 items
 <img src="https://media.discordapp.net/attachments/692192833637187706/1053045570429788160/allthemodium_furnace.png" align="left" width="226"/>
 
 ### Description
-The Allthemodium Furnace is created by either crafting the block itself, or using either the [Netherite to Allthemodium Furnace Upgrade]() on a [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#netherite-furnace). This furnace requires the mod [Allthemodium]() to be installed.
+The Allthemodium Furnace is created by either crafting the block itself, or using the [Netherite to Allthemodium Furnace Upgrade]() on a [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#netherite-furnace). This furnace requires the mod [Allthemodium]() to be installed.
 
 Cooktime: 5 (64 Items / 1 Second)  
 Items Processed: 16 items
@@ -141,4 +141,32 @@ Items Processed: 16 items
 ### Recipes
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053043434606309426/ironfurnaces_furnaces_allthemodium_furnace.png" width = 300/>
+</p>
+
+## Vibranium Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/1053045571063119872/vibranium_furnace.png" align="left" width="226"/>
+
+### Description
+The Vibranium Furnace is created by either crafting the block itself, or using the [Allthemodium to Vibranium Furnace Upgrade]() on an [Allthemodium Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#allthemodium-furnace). This furnace requires the mod [Allthemodium]() to be installed.
+
+Cooktime: 3 (213.33... Items / 1 Second)
+Items Processed: 32 items
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433931022496/ironfurnaces_furnaces_vibranium_furnace.png" width = 300/>
+</p>
+
+## Unobtanium Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/1053045570727591936/unobtainium_furnace.png" align="left" width="226"/>
+
+### Description
+The Unobtanium Furnace is created by either crafting the block itself, or using the [Vibranium to Unobtanium Furnace Upgrade]() on a [Vibranium Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#vibranium-furnace). This furnace requires the mod [Allthemodium]() to be installed.
+
+Cooktime: 1 (1280 Items / 1 Second)  
+Items Processed: 64 items
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043433591287838/ironfurnaces_furnaces_unobtainium_furnace.png" width = 300/>
 </p>
