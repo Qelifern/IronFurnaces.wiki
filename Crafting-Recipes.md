@@ -169,3 +169,26 @@ This page serves to provide an easy to access reference for all of the crafting 
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053073967277158400/ironfurnaces_item_heater.png" width = 300/>
 </p>
 
+### Rainbow Plating
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734882558648451/ironfurnaces_rainbow_plating_no_silver.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053088764844589076/ironfurnaces_rainbow_plating.png" width = 300/>
+</p>
+
+This recipe is different depending on if the [Silver Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces#silver-furnace-tier-15) can be crafted.
+
+### Rainbow Core
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734881879183473/ironfurnaces_rainbow_core.png" width = 300/>
+</p>
+
+### Rainbow Linker
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734882235691048/ironfurnaces_rainbow_linker.png" width = 300/>
+</p>
+
+### Furnace Settings Linker
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734880436334672/ironfurnaces_item_copy.png" width = 300/>
+</p>
+
