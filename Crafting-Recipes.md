@@ -192,3 +192,13 @@ This recipe is different depending on if the [Silver Furnace](https://github.com
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734880436334672/ironfurnaces_item_copy.png" width = 300/>
 </p>
 
+### Jovial: Halloween
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053090778613825668/ironfurnaces_item_spooky.png" width = 300/>
+</p>
+
+### Jovial: X-Mas
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053090778303451267/ironfurnaces_item_xmas.png" width = 300/>
+</p>
+
