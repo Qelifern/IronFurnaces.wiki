@@ -10,10 +10,8 @@ Cooktime: 160 (8 Items / Second)
 Items Processed: 1 item
 
 ### Recipes
-<div style="text-align: left;">
- <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png"/>
- <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png"/>
-</div>
+<img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png"/>
+<img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png"/>
 
 ## Gold Furnace
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226" height="251"/>
