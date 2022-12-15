@@ -4,7 +4,7 @@ The furnaces each have a logical upgrade path, as well as an upgrade item associ
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987965218846/iron_furnace.png" align="left" width="226"/>
 
 ### Description
-The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an iron furnace as well by using the [Copper to Iron Furnace Upgrade]().
+The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an iron furnace as well by using the [Copper to Iron Furnace Upgrade]().
 
 Cooktime: 160 (8 Items / Second)  
 Items Processed: 1 item
@@ -19,7 +19,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226"/>
 
 ### Description
-The Gold Furnace is created by either crafting the block itself, or using the [Iron to Gold Upgrade]() on an [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/_edit#iron-furnace). Additionally the [Silver Furnace]() can be upgraded to an gold furnace as well by using the [Silver to Gold Furnace Upgrade]().
+The Gold Furnace is created by either crafting the block itself, or using the [Iron to Gold Furnace Upgrade]() on an [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/_edit#iron-furnace). Additionally the [Silver Furnace]() can be upgraded to an gold furnace as well by using the [Silver to Gold Furnace Upgrade]().
 
 Cooktime: 120 (6 Items / Second)  
 Items Processed: 1 item
@@ -28,4 +28,46 @@ Items Processed: 1 item
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857787088926/ironfurnaces_furnaces_gold_furnace.png" width = 300/>
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053027092465459241/ironfurnaces_furnaces_gold_furnace2.png" width = 300/>
+</p>
+
+## Diamond Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/926932987352871023/diamond_furnace.png" align="left" width="226"/>
+
+### Description
+The Diamond Furnace is created by either crafting the block itself, or using the [Gold to Diamond Furnace Upgrade]() on a [Gold Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#gold-furnace).
+
+Cooktime: 80 (4 Items / Second)  
+Items Processed: 1 item
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053029498632810567/ironfurnaces_furnaces_diamond_furnace.png" width = 300/>
+</p>
+
+## Emerald Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/926932987562561536/emerald_furnace.png" align="left" width="226"/>
+
+### Description
+The Emerald Furnace is created by either crafting the block itself, or using the [Diamond to Emerald Furnace Upgrade]() on a [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#diamond-furnace).
+
+Cooktime: 80 (4 Items / Second)  
+Items Processed: 1 item
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
+</p>
+
+## Crystal Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/926932989164789810/crystal_furnace.png" align="left" width="226"/>
+
+### Description
+The Crystal Furnace is created by either crafting the block itself, or using the [Diamond to Crystal Furnace Upgrade]() on a [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#diamond-furnace).
+
+Cooktime: 80 (4 Items / Second)  
+Items Processed: 1 item
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
 </p>
