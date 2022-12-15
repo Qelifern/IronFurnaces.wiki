@@ -111,8 +111,8 @@ Cooktime: 20 (64 Items / 1 Second)
 Items Processed: 64 items
 
 ### Recipes
-<p float="center">
- <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300/>
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300 align = "center"/>
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734881879183473/ironfurnaces_rainbow_core.png" width = 300/>
  <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734882558648451/ironfurnaces_rainbow_plating_no_silver.png" width = 300/>
 </p>
