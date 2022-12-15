@@ -12,8 +12,8 @@ Items Processed: 1 item
 ### Recipes
 
 <p float="left">
- <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png" width = 300 align ="right"/>
- <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/ align = "right">
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png" width = 300/>
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png" width = 300/>
 </p>
 
 
