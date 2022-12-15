@@ -74,10 +74,6 @@ This page serves to provide an easy to access reference for all of the crafting 
 
 ### Stone to Iron Furnace Upgrade
 <p float="right">
- <img src="" width = 300/>
-</p>
-
-<p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734903484035152/ironfurnaces_upgrades_upgrade_iron.png" width = 300/>
 </p>
 
@@ -112,12 +108,21 @@ This page serves to provide an easy to access reference for all of the crafting 
 </p>
 
 ### Obsidian to Netherite Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734904289341490/ironfurnaces_upgrades_upgrade_netherite.png" width = 300/>
+</p>
 
 ### Netherite to Allthemodium Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053063462873464832/ironfurnaces_upgrades_upgrade_allthemodium.png" width = 300/>
+</p>
 
 ### Allthemodium to Vibranium Furnace Upgrade
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053063462449848440/ironfurnaces_upgrades_upgrade_vibranium.png" width = 300/>
+</p>
 
 ### Vibranium to Unobtanium Furnace Upgrade
-
-
-
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053063461959127150/ironfurnaces_upgrades_upgrade_unobtainium.png" width = 300/>
+</p>
