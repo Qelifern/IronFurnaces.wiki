@@ -126,3 +126,15 @@ This page serves to provide an easy to access reference for all of the crafting 
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053063461959127150/ironfurnaces_upgrades_upgrade_unobtainium.png" width = 300/>
 </p>
+
+## Misc
+### Wireless Heat Transmitter
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053073671180263454/ironfurnaces_heater.png" width = 300/>
+</p>
+
+### Wireless Heat Receiver 
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053073967277158400/ironfurnaces_item_heater.png" width = 300/>
+</p>
+
