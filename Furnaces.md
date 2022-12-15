@@ -50,7 +50,7 @@ Items Processed: 1 item
 ### Description
 The Emerald Furnace is created by either crafting the block itself, or using the [Diamond to Emerald Furnace Upgrade]() on a [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#diamond-furnace).
 
-Cooktime: 80 (4 Items / Second)  
+Cooktime: 40 (2 Items / Second)  
 Items Processed: 1 item
 
 ### Recipes
@@ -64,10 +64,25 @@ Items Processed: 1 item
 ### Description
 The Crystal Furnace is created by either crafting the block itself, or using the [Diamond to Crystal Furnace Upgrade]() on a [Diamond Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#diamond-furnace).
 
-Cooktime: 80 (4 Items / Second)  
+Cooktime: 40 (2 Items / Second)  
 Items Processed: 1 item
 
 ### Recipes
 <p float="right">
- <img src="https://media.discordapp.net/attachments/692192833637187706/1040734841370574998/ironfurnaces_furnaces_emerald_furnace.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053030522063966288/ironfurnaces_furnaces_crystal_furnace.png" width = 300/>
+</p>
+
+## Obsidian Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/926932988523069490/obsidian_furnace.png" align="left" width="226"/>
+
+### Description
+The Obsidian Furnace is created by either crafting the block itself, or using either the [Emerald to Obsidian Furnace Upgrade]() on an [Emerald Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#emerald-furnace) or the [Crystal to Obsidian Furnace Upgrade]() on an [Crystal Furnace].
+
+Cooktime: 20 (1 Items / Second)  
+Items Processed: 1 item
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734860114939914/ironfurnaces_furnaces_obsidian_furnace.png" width = 300/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857388642324/ironfurnaces_furnaces_obsidian_furnace2.png" width = 300/>
 </p>
