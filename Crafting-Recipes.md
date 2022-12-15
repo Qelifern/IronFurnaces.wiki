@@ -127,6 +127,37 @@ This page serves to provide an easy to access reference for all of the crafting 
  <img src="https://media.discordapp.net/attachments/692192833637187706/1053063461959127150/ironfurnaces_upgrades_upgrade_unobtainium.png" width = 300/>
 </p>
 
+## Augments
+### Augment: Blasting
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077023892983808/ironfurnaces_augments_augment_blasting.png" width = 300/>
+</p>
+
+### Augment: Smoking
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077023523880970/ironfurnaces_augments_augment_smoking.png" width = 300/>
+</p>
+
+### Augment: Factory
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077023238672394/ironfurnaces_augments_augment_factory.png" width = 300/>
+</p>
+
+### Augment: Generator
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077022945063023/ironfurnaces_augments_augment_generator.png" width = 300/>
+</p>
+
+### Augment: Speed
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077024652144721/ironfurnaces_augments_augment_speed.png" width = 300/>
+</p>
+
+### Augment: Fuel Efficiency
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053077024274661487/ironfurnaces_augments_augment_fuel.png" width = 300/>
+</p>
+
 ## Misc
 ### Wireless Heat Transmitter
 <p float="right">
