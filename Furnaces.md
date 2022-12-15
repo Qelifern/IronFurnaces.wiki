@@ -11,8 +11,8 @@ Items Processed: 1 item
 
 ### Recipes
 <div style="text-align: left;">
-<img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png"/>
-<img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png"/>
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858571415672/ironfurnaces_furnaces_iron_furnace.png"/>
+ <img src="https://cdn.discordapp.com/attachments/692192833637187706/1040734858927951892/ironfurnaces_furnaces_iron_furnace2.png"/>
 </div>
 
 ## Gold Furnace
@@ -26,6 +26,6 @@ Items Processed: 1 item
 
 ### Recipes
 <div style="text-align: left;">
-<img src="https://media.discordapp.net/attachments/692192833637187706/1040734857787088926/ironfurnaces_furnaces_gold_furnace.png"/>
-<img src="https://media.discordapp.net/attachments/692192833637187706/1040734858231697438/ironfurnaces_furnaces_gold_furnace2.png"/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734857787088926/ironfurnaces_furnaces_gold_furnace.png"/>
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1040734858231697438/ironfurnaces_furnaces_gold_furnace2.png"/>
 </div>
