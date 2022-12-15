@@ -105,7 +105,7 @@ Items Processed: 1 item
 <img src="https://cdn.discordapp.com/attachments/692192833637187706/926944510129373234/million_furnace.png" align="left" width="226"/>
 
 ### Description
-The Rainbow Furnace is created by either crafting the block itself, and cannot be created by upgrading another furnace. The Rainbow Furnace can also generate an additional 10 kRF/tick if it is linked to all other furnaces using a [Rainbow Linker](). All furnaces must be generators, powered, and linked.
+The Rainbow Furnace is created by either crafting the block itself, and cannot be created by upgrading another furnace. The Rainbow Furnace can also generate an additional 10 kRF/tick if it is linked to all other furnaces as generators using a [Rainbow Linker]().
 
 Cooktime: 20 (64 Items / 1 Second)  
 Items Processed: 64 items
