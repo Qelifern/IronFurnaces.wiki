@@ -17,7 +17,7 @@ Items Processed: 1 item
 
 
 ## Gold Furnace
-<img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226" height="251"/>
+<img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226"/>
 
 ### Description
 The Gold Furnace is created by either crafting the block itself, or using the [Iron to Gold Upgrade]() on an [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/_edit#iron-furnace). Additionally the [Silver Furnace]() can be upgraded to an gold furnace as well by using the [Silver to Gold Furnace Upgrade]().
