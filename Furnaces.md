@@ -128,3 +128,17 @@ Items Processed: 64 items
 <p float="right">
  <img src="https://media.discordapp.net/attachments/692192833637187706/1040734859259281408/ironfurnaces_furnaces_million_furnace.png" width = 300/>
 </p>
+
+## Allthemodium Furnace
+<img src="https://media.discordapp.net/attachments/692192833637187706/1053045570429788160/allthemodium_furnace.png" align="left" width="226"/>
+
+### Description
+The Allthemodium Furnace is created by either crafting the block itself, or using either the [Netherite to Allthemodium Furnace Upgrade]() on a [Netherite Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/#netherite-furnace). This furnace requires the mod [Allthemodium]() to be installed.
+
+Cooktime: 5 (64 Items / 1 Second)  
+Items Processed: 16 items
+
+### Recipes
+<p float="right">
+ <img src="https://media.discordapp.net/attachments/692192833637187706/1053043434606309426/ironfurnaces_furnaces_allthemodium_furnace.png" width = 300/>
+</p>
