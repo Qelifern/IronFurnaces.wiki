@@ -18,7 +18,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987965218846/iron_furnace.png" align="left" width="226"/>
 
 ### Description
-The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an iron furnace as well by using the [Copper to Iron Furnace Upgrade]().
+The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an Iron Furnace by using the [Copper to Iron Furnace Upgrade]() on a [Copper Furnace]().
 
 Cooktime: 160 (1 Item / 8 Seconds)  
 Items Processed: 1 item
