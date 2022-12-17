@@ -4,7 +4,7 @@ Furnaces each have a logical upgrade path, as well as an upgrade item associated
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988955078686/copper_furnace.png" align="left" width="226"/>
 
 ### Description
-The copper furnace is created by either crafting the block itself, or using the [Stone to Copper Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace).
+The Copper Furnace is created by either crafting the block itself, or using the [Stone to Copper Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace).
 
 Cooktime: 180 (1 Item / 9 Seconds)  
 Items Processed: 1 item
@@ -18,7 +18,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987965218846/iron_furnace.png" align="left" width="226"/>
 
 ### Description
-The iron furnace is created by either crafting the block itself, or using the [Stone to Iron Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the [Copper Furnace]() can be upgraded to an Iron Furnace by using the [Copper to Iron Furnace Upgrade]() on a [Copper Furnace]().
+The Iron Furnace is created by either crafting the block itself, or using the [Stone to Iron Furnace Upgrade]() on a [Stone Furnace](https://minecraft.fandom.com/wiki/Furnace). Additionally the Iron Furnace can be obtained by using the [Copper to Iron Furnace Upgrade]() on a [Copper Furnace]().
 
 Cooktime: 160 (1 Item / 8 Seconds)  
 Items Processed: 1 item
@@ -33,7 +33,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932988757958776/silver_furnace.png" align="left" width="226"/>
 
 ### Description
-The silver furnace is created by either crafting the block itself, or using the [Copper to Silver Furnace Upgrade]() on a [Copper Furnace](). Additionally the [Iron Furnace]() can be upgraded to a silver furnace as well by using the [Iron to Silver Furnace Upgrade]().
+The Silver Furnace is created by either crafting the block itself, or using the [Copper to Silver Furnace Upgrade]() on a [Copper Furnace](). Additionally the furnace can be obtained by using the [Iron to Silver Furnace Upgrade]() on an [Iron Furnace]().
 
 Cooktime: 140 (1 Item / 7 Seconds)  
 Items Processed: 1 item
@@ -48,7 +48,7 @@ Items Processed: 1 item
 <img src="https://media.discordapp.net/attachments/692192833637187706/926932987759702026/gold_furnace.png" align="left" width="226"/>
 
 ### Description
-The Gold Furnace is created by either crafting the block itself, or using the [Iron to Gold Furnace Upgrade]() on an [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/_edit#iron-furnace). Additionally the [Silver Furnace]() can be upgraded to an gold furnace as well by using the [Silver to Gold Furnace Upgrade]().
+The Gold Furnace is created by either crafting the block itself, or using the [Iron to Gold Furnace Upgrade]() on an [Iron Furnace](https://github.com/Qelifern/IronFurnaces/wiki/Furnaces/_edit#iron-furnace). Additionally the Gold Furnace can be obtained by using the [Silver to Gold Furnace Upgrade]() on a [Silver Furnace]().
 
 Cooktime: 120 (1 Item / 6 Seconds)  
 Items Processed: 1 item
